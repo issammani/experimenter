@@ -2250,6 +2250,17 @@ IOS_APPLE_INTELLIGENCE_AVAILABLE_USER = NimbusTargetingConfig(
     application_choice_names=(Application.IOS.name,),
 )
 
+IOS_APPLE_INTELLIGENCE_UNAVAILABLE_USER = NimbusTargetingConfig(
+    name="Apple Intelligence Unavailable Users",
+    slug="ios_apple_intelligence_unavailable_user",
+    description="Users that don't have apple intelligence available",
+    targeting="is_apple_intelligence_available == false",
+    desktop_telemetry="",
+    sticky_required=False,
+    is_first_run_required=False,
+    application_choice_names=(Application.IOS.name,),
+)
+
 IOS_IPHONE_USERS_ONLY = NimbusTargetingConfig(
     name="iPhone users only",
     slug="ios_iphone_users_only",
